@@ -5,7 +5,7 @@ Students: Jonathan Dervishi and Rick Bastien | UMB emails: Jonathan.Dervishi001@
 ## About this project
 This is a portfolio website showing our work together. It would mostly be for future employers, but it can also be used for anyone who is interested in looking at our experiences we have done together professionally.
 ## Live site
-https://github.com/RickB07/rickb07.github.io/tree/main
+rickb07.github.io
 ## Features
 -The footer shows the current year
 -The projects has a category selector and a technical skills view option, these buttons use the "click" function and stop the propagation in order to avoid bugs.
