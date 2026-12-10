@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <title>Pathfinders</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Pathfinders</h1>
+        <button id="dark-mode-button">Enable dark mode</button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience and Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to our portfolio! We are studying Information technology together and this is our portfolio detailing our past experiences!</p>
+            <a href="#projects"><button>Our Projects</button></a><br><br>
+            <img class="profile-picture" src="images/jonathan-avatar.png"/>
+            <img clas="profile-picture" src="images/rick-avatar.png"/>
+        </section>
+        <section id="about">
+            <h2>About</h2>
+            <!-- Jonathan -->
+            <p>Jonathan is studying IT at UMB, but has done IT programs in high school before. He is also doing a minor in biology as well. He is looking forward to graduating with a BS degree.</p>
+            <!-- Rick -->
+            <p>Rick is also studying IT at UMB, and has done IT programs in high school as well. He is looking forward to landing an IT internship and graduating with a BS degree.</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div>
+                <button data-category="All" class="category-filter">All</button>
+                <button data-category="Games" class="category-filter">Games</button>
+                <button data-category="Websites" class="category-filter">Websites</button>
+                <button data-category="Applications" class="category-filter">Applications</button>
+            </div>
+            <div id="projects-container">
+
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>Jonathan</p>
+            <!-- 5 skills needed to be listed -->
+            <ul>
+                <li>Programming</li>
+                <li>Computer support</li>
+                <li>Software troubleshooting</li>
+                <li>Networking</li>
+                <li>Databases</li>
+            </ul>
+            <p>Rick</p>
+            <!-- 5 skills needed to be listed -->
+            <ul>
+                <li>Programming</li>
+                <li>Linux</li>
+                <li>Networking</li>
+                <li>Windows Server</li>
+                <li>Cloud computing</li>
+            </ul>
+        </section>
+        <section id="experience">
+            <h2>Education and Experience</h2>
+            <p>Jonathan</p>
+            <table>
+                <thead>
+                    <th>Where</th>
+                    <th>Role / degree</th>
+                    <th>Date</th>
+                    <th>Experience</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Weymouth High School</td>
+                        <td>High School Diploma</td>
+                        <td>June 2025</td>
+                        <td>IT shop</td>
+                    </tr>
+                    <tr>
+                        <td>Umass Boston</td>
+                        <td>Bachelor of Science</td>
+                        <td>In Progress</td>
+                        <td>IT Major, Biology Minor</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Rick</p>
+            <table>
+                <thead>
+                    <th>Where</th>
+                    <th>Role / degree</th>
+                    <th>Date</th>
+                    <th>Experience</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dearborn STEM Academy</td>
+                        <td>High School Diploma</td>
+                        <td>June 2021</td>
+                        <td>Google IT Certificate</td>
+                    </tr>
+                    <tr>
+                        <td>Umass Boston</td>
+                        <td>Bachelor of Science</td>
+                        <td>In Progress</td>
+                        <td>IT Major</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <!-- email error -->
+                <p id="name-error" class="error"></p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <!-- email error -->
+                <p id="email-error" class="error"></p>
+                <label for="message">Message</label>
+                <textarea id="message" name="message"></textarea>
+                <p id="message-character-counter">Message characters: 0/200</p>
+                <!-- message error -->
+                <p id="message-error" class="error"></p>
+                <input type="submit" value="Submit">
+            </form>
+            <p id="email-success-message" class="success"></p>
+            <p>Jonathan: jonathan.dervishi001@umb.edu</p>
+            <p>Rick: rick.bastien001@umb.edu</p>
+        </section>
+    </main>
+    <footer>
+        <p id="footer-credits"></p>
+        <a href="">Github</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
