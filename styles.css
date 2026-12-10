@@ -1,0 +1,175 @@
+/* C1 */
+
+/* Applies padding and borders to all elements. */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Limits main content width to 1000px and centers it horizontally. */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Changes the font size and background color of content within body. */
+body {
+    font-size: 17.4px;
+    background-color: #FFF;
+}
+
+/* Changes the text color of nav and footer a links. */
+nav a, footer a {
+    color: cyan;
+}
+
+/* Changes the background color of buttons and text boxes. */
+button, input, textarea {
+    background-color: #9CA3A8;
+}
+
+
+/* C2 */
+
+/* Uses flexbox to arrange nav links horizontally with 4px spacing. */
+nav {
+    display: flex;
+    gap: 4px;
+}
+
+/* Arranges project cards in a flexible row, allowing wrapping and 16px spacing, with a reasonable minimum height. */
+#projects {
+    gap: 5px;
+    min-height: 384px;
+}
+
+
+/* C3 */
+
+/* Stacks the nav links and project cards vertically with 4px spacing and a max width of 600px for mobile devices. */
+@media (max-width: 600px) {
+    nav, #projects {
+        flex-direction: column;
+        gap: 4px; 
+    }
+}
+
+
+/* C4 */
+
+/* Changes the background, text and card colors in dark mode. */
+body.dark, body.dark #projects, body.dark button, body.dark [type="submit"] {
+    background-color: #292B2D;
+    color: floralwhite 
+}
+
+/* Changes the color of the Email and Content text boxes in dark mode. */
+body.dark input, body.dark textarea {
+    background-color: #3A4044;
+    color: floralwhite;
+    border: 1px solid #747B80;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Highlights the currently selected filter button. */
+.active {
+    background-color: #bdbec0ed;
+    color: floralwhite;
+    border: 2px solid #2e4852
+}
+
+/* Displays form error messages in red. */
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+/* C5 */
+
+/* Changes the color of buttons when the mouse hovers over them. */
+button:hover {
+    background-color: #bdbec0ed;
+}
+
+/* Changes the color of nav and footer links when the mouse hovers over them. */
+nav a:hover, footer a:hover {
+    color: #2156dd
+}
+
+/* Some extra polish */
+h1 {
+    color: white;
+    margin: 10px;
+    text-align: left;
+}
+
+h2 {
+    text-align: center;
+}
+
+section {
+    border: 2px solid #555;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+}
+
+table 
+{
+    table-layout:fixed;
+    width:100%;
+}
+
+/* Sets a background color for the header */
+header {
+    background-color: #555;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+footer {
+    background-color: #999;
+    margin-top: 40px;
+}
+
+th, td {
+    border: 2px solid #222;
+}
+
+a {
+    text-decoration: none;
+}
+
+#project-container {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.project-card {
+    display: flexbox;
+    border: 2px solid #555;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    min-height: 200px;
+}
+
+.project-card > img {
+    max-width: 100%;
+}
+
+/* Profile picture shouldn't be big */
+.profile-picture {
+    display: flexbox;
+    width: 128px;
+    height: 128px;
+}
