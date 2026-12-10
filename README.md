@@ -24,7 +24,7 @@ Rick: What I learned about HTML is that it defines the structure of a webpage wi
 ## A problem I solved
 Jonathan: when I was working on the JS contact work I used the contact form instead of the document for selecting the IDs needed for the form to work as intended. It was however easy to fix since I just had to replace the node with the document and everything worked:
 
-Rick: One problem I solved was filtering tasks in the Study Planner assignment using .filter().
+Rick: One problem I solved was getting the Submit button's color to change in dark mode. I had to refer to its type attribute and it worked.
 ## Who did what
 Jonathan Dervishi: Setting up files, filling out credits, creating the HTML and JS
 Rick Bastien: CSS and CSS Foundation, Web Hosting
