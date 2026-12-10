@@ -19,6 +19,7 @@ Unzip the "portfolio" file and click the "index.html" to have it open in a brows
 -script.js: runs the logic for this website such as the projects and contact form
 ## What I learned
 Jonathan: As for HTML I did already know some stuff with past experience, although I'd say I learnt the data attributes. As for CSS I would say the selectors and some styling too. As for JS some of the querying was what I have learned. As for event handling "submit" would be one, but stuff such as stop propagation and stopping the page from reloading was a good one.
+
 Rick: What I learned about HTML is that it defines the structure of a webpage with a series of elements that tell the browser how to display content. For CSS, I learned that it's the presentation of the webpage, such as the style, colors, and fonts. For JS, I learned that it is the behavior of the website, like making something happen when a part of the webpage is interacted with. For DOM and Events, I learned that an HTML webpage is represented as a tree of objects, and how JS handles, detects, and responds to events.
 ## A problem I solved
 Jonathan: when I was working on the JS contact work I used the contact form instead of the document for selecting the IDs needed for the form to work as intended. It was however easy to fix since I just had to replace the node with the document and everything worked:
